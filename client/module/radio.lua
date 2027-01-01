@@ -247,7 +247,7 @@ RegisterCommand('+radiotalk', function()
 				local checkFailed = false
 				local animPlayed = false -- NEW FLAG to prevent re-triggering
 				while radioPressed do
-					if radioChannel < 0 or not IsRadioEnabled() then
+					if radioChannel < 0 or not IsRadioEnabled() or (GetConvarBool("voice_disableRadioWhenShooting", false) and IsPedShooting(cache.ped)) then
 						checkFailed = true
 						break
 					end
