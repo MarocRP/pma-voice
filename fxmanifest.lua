@@ -20,6 +20,7 @@ client_scripts {
 	'client/init/submix.lua',
 	'client/module/*.lua',
 	'client/*.lua',
+	'@ss_flights/integrations/pma-voice/client_intercom.lua',
 }
 
 server_scripts {
